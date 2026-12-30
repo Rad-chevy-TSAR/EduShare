@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS edushare_user CHARACTER SET utf8mb4;
+CREATE USER 'edu_user'@'%' IDENTIFIED BY 'local-edu-db';
+GRANT ALL ON edushare_user.* TO 'edu_user'@'%';
+CREATE DATABASE IF NOT EXISTS edushare_resource CHARACTER SET utf8mb4;
+CREATE USER 'edu_resource'@'%' IDENTIFIED BY 'local-edu-db';
+GRANT ALL ON edushare_resource.* TO 'edu_resource'@'%';
+CREATE DATABASE IF NOT EXISTS edushare_booking CHARACTER SET utf8mb4;
+CREATE USER 'edu_booking'@'%' IDENTIFIED BY 'local-edu-db';
+GRANT ALL ON edushare_booking.* TO 'edu_booking'@'%';
+CREATE DATABASE IF NOT EXISTS edushare_usage CHARACTER SET utf8mb4;
+CREATE USER 'edu_usage'@'%' IDENTIFIED BY 'local-edu-db';
+GRANT ALL ON edushare_usage.* TO 'edu_usage'@'%';

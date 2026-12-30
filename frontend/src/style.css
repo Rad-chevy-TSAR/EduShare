@@ -1,0 +1,56 @@
+*{box-sizing:border-box}
+:root{font-family:"Microsoft YaHei",sans-serif;color:#183449;background:#f3f6f8;--el-color-primary:#087a74;--el-color-primary-light-3:#269891;--el-color-primary-light-9:#e8f6f4;--el-border-radius-base:7px}
+a{text-decoration:none;color:inherit}
+h1,h2{letter-spacing:1px}
+h2{margin:0 0 24px;font-size:23px}
+.login{margin:0 auto;max-width:1450px;display:grid;grid-template-columns:1.2fr 1fr;min-height:100vh;background:white}
+.campus{position:relative;overflow:hidden;padding:10% 12%;background:linear-gradient(145deg,#113e51,#086d6e);color:white}
+.campus h1{font-size:clamp(30px,3.3vw,55px);margin:14vh 0 0;line-height:1.55;position:relative;z-index:1}
+.campus svg{position:absolute;bottom:0;left:0;width:100%;max-height:46vh}
+.brand{display:flex;align-items:center;gap:12px;font-size:23px;font-weight:bold;color:white}
+.brand i{display:grid;place-items:center;width:35px;height:35px;border-radius:10px;background:#a1edce;color:#104951}
+.login form,.panel form{width:min(78%,370px);margin:auto}
+.login form h2{font-size:28px;margin-bottom:40px}
+form label{display:block;font-size:14px}
+form label .el-input{margin:10px 0 22px}
+.login button.el-button--primary{width:100%;margin-top:12px}
+.shell{display:grid;grid-template-columns:218px 1fr;min-height:100vh}
+aside{background:#123544;color:#c0d5dd;display:flex;flex-direction:column;padding:25px 16px}
+aside .brand{margin:0 10px 40px}
+nav a,.out{display:flex;gap:14px;align-items:center;border-radius:8px;padding:14px 18px;font-size:15px;margin-bottom:6px}
+nav a:hover,.out:hover{background:#24495a}
+nav a.router-link-active{background:#087a74;color:white}
+.out{margin-top:auto;color:inherit;cursor:pointer;border:0;background:none}
+main{min-width:0}
+header{height:78px;padding:0 4%;display:flex;align-items:center;justify-content:space-between;background:white;border-bottom:1px solid #e6ebef;font-size:14px}
+section{max-width:1300px;margin:auto;padding:36px 4%}
+.hero{background:radial-gradient(circle at 85% 135%,#399991 0 19%,transparent 19.2%),radial-gradient(circle at 95% 120%,#257e80 0 33%,transparent 33.2%),linear-gradient(115deg,#144b5b,#086762);color:white;border-radius:16px;padding:34px;margin-bottom:36px}
+.hero h1{margin:10px 0 16px;font-size:29px}
+.hero span,.hero small{color:#c3e5e2}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.panel,.tiles a{background:white;border:1px solid #e1eaee;border-radius:14px;padding:26px}
+.tiles a{font-weight:bold}
+.tiles a:hover{border-color:#138278}
+.tiles i{float:right;color:#138278}
+.tiles p{font-size:14px;color:#647888;font-weight:400;margin-bottom:0}
+.tools{display:flex;justify-content:space-between;gap:12px;margin-bottom:22px}
+.tools .el-input{max-width:320px}
+.panel form{margin:36px 0 0}
+.el-table{--el-table-header-bg-color:#f2f6f7;--el-table-header-text-color:#465f70;--el-table-row-hover-bg-color:#f1faf8}
+.el-table .el-table__cell{padding:14px 0}
+@media(max-width:760px){
+  .login,.shell{display:block}
+  .campus{padding:30px;height:220px}
+  .campus h1{font-size:22px;margin-top:25px}
+  .campus svg{width:45%;left:auto;right:0}
+  .login form{padding:48px 0}
+  aside{padding:12px}
+  aside .brand{margin:0 0 10px}
+  nav{display:flex;overflow:auto}
+  nav a{padding:10px;white-space:nowrap;font-size:14px;gap:5px}
+  .out{position:absolute;top:10px;right:8px}
+  header{height:55px;justify-content:flex-end}
+  header>span{display:none}
+  section{padding:22px 4%}
+  .panel{padding:14px}
+}
