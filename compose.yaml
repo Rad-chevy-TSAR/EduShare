@@ -1,6 +1,6 @@
 name: edushare
 x-app: &app
-  environment:
+  environment: &app-env
     DB_HOST: mysql
     DB_PORT: 3306
     NACOS_ADDR: nacos:8848
@@ -61,6 +61,9 @@ services:
 
   booking-service:
     <<: *app
+    environment:
+      <<: *app-env
+      BOOKING_USAGE_TOKEN: ${BOOKING_USAGE_TOKEN:-}
     build:
       context: .
       args:
@@ -68,6 +71,9 @@ services:
 
   usage-service:
     <<: *app
+    environment:
+      <<: *app-env
+      BOOKING_USAGE_TOKEN: ${BOOKING_USAGE_TOKEN:-}
     build:
       context: .
       args:
